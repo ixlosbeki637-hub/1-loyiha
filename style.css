@@ -1,0 +1,313 @@
+/* html elementlarini cssga ulab stil berish uchun 3ta yo'l bor bular
+    1. teglar nomini yozish orqali bunda teg nomi yoziladi
+    2. classlar berish orqali ulanadi bunda calss nomi oldiga . belgisi qo'yiladi
+    3. IDlar berish orqali ulanadi bunda id nomi oldiga # belgisi qo'yiladi
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+
+
+
+.uch{
+    background-color: green;
+}
+#bir{
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+/* flexbox */
+
+.blog{
+    width: 70%;
+    height: 750px;
+    border: 5px solid green; 
+    display: flex;
+    /* flexbox code ishlashi uchun - display:flex;  codi yoziadi */
+    /* justify-content: space-between; */
+    /* justify-content - elementlarni eniga X o'qi bo'yicha joylashuvini boshqaradi */
+    /* align-items: center; */
+    /* align-items - elementlarni bo'yiga Y o'qi bo'yicha joylashuvini boshqaradi */
+    /* align-content - elementlarni bo'yiga Y o'qi bo'yicha joylashuvini boshqaradi bunda itemsdan yo'q ko'proq funksiyalar mavjud */
+     justify-content: space-between; 
+    flex-wrap: wrap; 
+    /* flex-wrap - elementlar qisilib joy topilmasa yangi qatorga tushirib beruvchi code */
+    
+    /* flex-direction elementlarni boshqaruv yo'nalishini o'zgatiruvchi code bundan column va row qiymaltari ishlatiladi agar column qiymati qabul qilinsa elementlardagi justify-content va align-items codelari teskari ishlashni boshlaydi */   
+
+}
+.item {
+    width: 200px;
+    height: 200px;
+    border: 2px solid red;
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    align-items: center;
+}
+.item:nth-child(odd){
+    background-color: rgb(19, 244, 86);
+}
+
+/* position */
+
+
+.position_blog{
+    width: 1000px;
+    min-height: 300vh;
+    border: 10px solid red;
+    margin: 200px auto;
+    position: relative;
+    background: linear-gradient(to top, brown,gray);
+}
+.position_item1{
+    width: 500px;
+    background-color: rgba(217, 240, 8, 0.481);
+    height: 100px;
+    bottom: 0;
+    right: 0;
+
+}
+.position_item2{
+    width: 20%;
+    background-color: green;
+    height: 100px;
+   
+}
+.position_item3{
+    width: 60%;
+    background-color: rgb(235, 5, 169);
+    height: 100px;
+}
+.position_item4{
+    width: 80%;
+    background-color: rgb(16, 85, 222);
+    height: 100px;
+}
+
+
+/* nav */
+.nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: rgb(75, 199, 243);
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+ul{
+    display: flex;
+}
+a{
+    text-decoration: none;
+}
+.nav-link{
+    color: #fff;
+}
+li{
+    list-style: none;
+    margin-right: 40px;
+    border: 1px solid #fff;
+    padding: 4px 10px;
+    transition: .5s;
+}
+li:hover{
+    background: #fff
+}
+li:hover .nav-link{
+    color: rgba(0, 187, 255, 0.566);
+}
+
+/* galareya */
+.container{
+   max-width: 1200px;
+   width: 100%;
+    margin: 0 auto;
+}
+.gal_title{
+    text-align: center;
+    font-size: 50px;
+    background-color: brown;
+    color: #fff;
+    margin-top: 70px;
+}
+.gal_card{
+    max-width: 350px;
+    width: 100%;
+    border: 1px solid blue;
+    padding: 5px;
+    border-radius: 10px;
+    margin: 15px;
+    overflow: hidden;
+    transition: .5s ease;
+}
+img{
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+    height: 300px;
+    object-fit: cover;
+    transition: .5s ease;
+}
+.card-title{
+  text-transform: uppercase;
+}
+.card-text{
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.3;
+}   
+.galareya_blog{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.gal_card:hover{
+    background:yellow;
+    box-shadow: 0 0 15px #000;
+}
+.gal_card:hover .img{
+    transform:skew(10deg);
+}
+.register-container{
+padding: 100px;
+}
+
+/* Umumiy sozlamalar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Sarlavha paneli (Header) */
+.main-header {
+    background-color: #802424; /* Siz rasmda tanlagan qizg'ish-jigarrang rang */
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 24px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Konteyner */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Mashina ma'lumotlari blogi (Flexbox orqali ikki ustun qilish) */
+.car-details {
+    display: flex;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Rasm qismi */
+.car-image {
+    flex: 1;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.car-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Rasmni buzmasdan chiroyli joylashtiradi */
+    display: block;
+}
+
+/* Ma'lumotlar qismi */
+.car-info {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.car-info h2 {
+    font-size: 28px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.car-info .price {
+    font-size: 22px;
+    color: #2b78e4;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.car-info .description {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Texnik xususiyatlar ro'yxati */
+.specs {
+    list-style: none;
+    margin-bottom: 30px;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+.specs li {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.specs li strong {
+    color: #444;
+}
+
+/* Orqaga qaytish tugmasi */
+.back-btn {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.back-btn:hover {
+    background-color: #555;
+}
+
+/* Ekran kichiklashganda (Mobil telefonlar uchun) moslashuvchanlik */
+@media (max-width: 768px) {
+    .car-details {
+        flex-direction: column;
+    }
+    
+    .car-info {
+        padding: 20px;
+    }
+}
